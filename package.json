@@ -1,0 +1,16 @@
+{
+  "name": "gddb-vram-budget",
+  "main": "./lib/main",
+  "version": "1.0.0",
+  "description": "Compute GPU VRAM texture budgets (BC7/ASTC/RGBA8) and sprite sheet UV grids inside Pulsar Editor — powered by GameDevDB",
+  "keywords": ["gamedev", "vram", "sprites", "textures", "gamedevdb"],
+  "homepage": "https://gamedevdb.com/free-tools/vram-texture-budget-calculator",
+  "repository": "https://github.com/nyyhao/gddb-vram-pulsar",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.0.0 <2.0.0"
+  },
+  "activationCommands": {
+    "atom-workspace": ["gddb-vram-budget:estimate-2k-bc7"]
+  }
+}
